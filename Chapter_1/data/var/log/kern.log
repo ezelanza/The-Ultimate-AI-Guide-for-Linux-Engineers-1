@@ -1,0 +1,500 @@
+2025-10-05 19:02:37 [WARN] (docker): GPU temperature at 79.8°C
+2025-10-05 19:02:41 [INFO] (kernel): Restarting container due to memory limit.
+2025-10-05 19:02:59 [WARN] (redis): New client connected from 192.168.0.107
+2025-10-05 19:03:01 [WARN] (nginx): Restarting container due to memory limit.
+2025-10-05 19:02:53 [CRITICAL] (systemd): New client connected from 192.168.0.107
+2025-10-05 19:03:12 [WARN] (kernel): Unexpected token in input stream.
+2025-10-05 19:02:55 [DEBUG] (kernel): Worker thread exited unexpectedly.
+2025-10-05 19:03:26 [DEBUG] (rag_agent): Started service successfully.
+2025-10-05 19:03:17 [INFO] (scheduler): Connection timeout. Retrying...
+2025-10-05 19:04:25 [WARN] (nginx): Connection established.
+2025-10-05 19:03:07 [INFO] (systemd): Started service successfully.
+2025-10-05 19:03:54 [INFO] (redis): Connection timeout. Retrying...
+2025-10-05 19:04:49 [INFO] (systemd): Connection timeout. Retrying...
+2025-10-05 19:02:50 [CRITICAL] (kernel): Inference completed in 143.30 ms.
+2025-10-05 19:04:29 [DEBUG] (kernel): Unexpected token in input stream.
+2025-10-05 19:04:52 [WARN] (redis): Started service successfully.
+2025-10-05 19:03:25 [ERROR] (kernel): Inference completed in 143.30 ms.
+2025-10-05 19:04:19 [CRITICAL] (systemd): Connection timeout. Retrying...
+2025-10-05 19:06:49 [ERROR] (nginx): New client connected from 192.168.0.107
+2025-10-05 19:04:31 [ERROR] (rag_agent): Worker thread exited unexpectedly.
+2025-10-05 19:07:37 [INFO] (docker): Inference completed in 143.30 ms.
+2025-10-05 19:05:04 [WARN] (postgres): Cache miss for key: session_id.
+2025-10-05 19:07:01 [DEBUG] (redis): Inference completed in 143.30 ms.
+2025-10-05 19:06:04 [ERROR] (sshd): GPU temperature at 79.8°C
+2025-10-05 19:07:49 [WARN] (openvino): Connection timeout. Retrying...
+2025-10-05 19:06:47 [ERROR] (openvino): Restarting container due to memory limit.
+2025-10-05 19:04:21 [DEBUG] (scheduler): Connection timeout. Retrying...
+2025-10-05 19:06:13 [DEBUG] (postgres): Started service successfully.
+2025-10-05 19:07:17 [WARN] (rag_agent): Started service successfully.
+2025-10-05 19:06:00 [CRITICAL] (redis): Restarting container due to memory limit.
+2025-10-05 19:06:07 [WARN] (postgres): Connection established.
+2025-10-05 19:04:10 [ERROR] (nginx): Restarting container due to memory limit.
+2025-10-05 19:03:09 [DEBUG] (kernel): Worker thread exited unexpectedly.
+2025-10-05 19:04:49 [WARN] (redis): Restarting container due to memory limit.
+2025-10-05 19:05:27 [DEBUG] (docker): Worker thread exited unexpectedly.
+2025-10-05 19:09:02 [DEBUG] (sshd): Worker thread exited unexpectedly.
+2025-10-05 19:11:37 [ERROR] (redis): Worker thread exited unexpectedly.
+2025-10-05 19:05:42 [DEBUG] (rag_agent): Unexpected token in input stream.
+2025-10-05 19:09:35 [WARN] (postgres): GPU temperature at 79.8°C
+2025-10-05 19:11:43 [ERROR] (scheduler): Cache miss for key: session_id.
+2025-10-05 19:03:17 [DEBUG] (docker): Inference completed in 143.30 ms.
+2025-10-05 19:12:11 [CRITICAL] (sshd): Inference completed in 143.30 ms.
+2025-10-05 19:04:01 [DEBUG] (rag_agent): Started service successfully.
+2025-10-05 19:06:12 [ERROR] (systemd): Worker thread exited unexpectedly.
+2025-10-05 19:08:29 [DEBUG] (systemd): Connection established.
+2025-10-05 19:10:52 [ERROR] (sshd): GPU temperature at 79.8°C
+2025-10-05 19:13:21 [CRITICAL] (openvino): Connection timeout. Retrying...
+2025-10-05 19:11:14 [CRITICAL] (postgres): Unexpected token in input stream.
+2025-10-05 19:06:37 [DEBUG] (scheduler): New client connected from 192.168.0.107
+2025-10-05 19:09:58 [INFO] (postgres): Connection established.
+2025-10-05 19:06:47 [INFO] (kernel): Restarting container due to memory limit.
+2025-10-05 19:11:07 [ERROR] (redis): Restarting container due to memory limit.
+2025-10-05 19:15:37 [CRITICAL] (docker): Connection established.
+2025-10-05 19:13:13 [ERROR] (openvino): Inference completed in 143.30 ms.
+2025-10-05 19:03:31 [WARN] (rag_agent): Inference completed in 143.30 ms.
+2025-10-05 19:03:32 [CRITICAL] (openvino): Connection established.
+2025-10-05 19:14:45 [ERROR] (redis): Started service successfully.
+2025-10-05 19:09:16 [INFO] (postgres): New client connected from 192.168.0.107
+2025-10-05 19:04:33 [INFO] (sshd): Unexpected token in input stream.
+2025-10-05 19:12:27 [ERROR] (sshd): Cache miss for key: session_id.
+2025-10-05 19:11:37 [INFO] (redis): Started service successfully.
+2025-10-05 19:13:48 [CRITICAL] (nginx): Unexpected token in input stream.
+2025-10-05 19:03:39 [INFO] (sshd): Started service successfully.
+2025-10-05 19:08:55 [ERROR] (redis): Started service successfully.
+2025-10-05 19:03:41 [CRITICAL] (kernel): GPU temperature at 79.8°C
+2025-10-05 19:05:52 [WARN] (postgres): Connection timeout. Retrying...
+2025-10-05 19:05:55 [ERROR] (docker): Restarting container due to memory limit.
+2025-10-05 19:05:58 [CRITICAL] (sshd): Inference completed in 143.30 ms.
+2025-10-05 19:17:21 [WARN] (docker): GPU temperature at 79.8°C
+2025-10-05 19:17:34 [DEBUG] (sshd): Worker thread exited unexpectedly.
+2025-10-05 19:10:47 [WARN] (postgres): New client connected from 192.168.0.107
+2025-10-05 19:09:43 [WARN] (postgres): Connection timeout. Retrying...
+2025-10-05 19:14:37 [CRITICAL] (scheduler): Connection timeout. Retrying...
+2025-10-05 19:13:34 [ERROR] (docker): Unexpected token in input stream.
+2025-10-05 19:18:39 [INFO] (postgres): Worker thread exited unexpectedly.
+2025-10-05 19:18:52 [WARN] (postgres): Connection timeout. Retrying...
+2025-10-05 19:11:29 [WARN] (rag_agent): Unexpected token in input stream.
+2025-10-05 19:12:53 [CRITICAL] (postgres): New client connected from 192.168.0.107
+2025-10-05 19:22:07 [INFO] (docker): Cache miss for key: session_id.
+2025-10-05 19:18:25 [INFO] (nginx): New client connected from 192.168.0.107
+2025-10-05 19:06:37 [DEBUG] (redis): Unexpected token in input stream.
+2025-10-05 19:20:10 [CRITICAL] (kernel): Inference completed in 143.30 ms.
+2025-10-05 19:21:45 [INFO] (postgres): Cache miss for key: session_id.
+2025-10-05 19:16:27 [ERROR] (openvino): GPU temperature at 79.8°C
+2025-10-05 19:04:01 [WARN] (postgres): Inference completed in 143.30 ms.
+2025-10-05 19:05:27 [DEBUG] (postgres): Cache miss for key: session_id.
+2025-10-05 19:24:07 [DEBUG] (redis): Started service successfully.
+2025-10-05 19:24:22 [INFO] (nginx): Started service successfully.
+2025-10-05 19:20:13 [ERROR] (sshd): Restarting container due to memory limit.
+2025-10-05 19:20:25 [DEBUG] (postgres): GPU temperature at 79.8°C
+2025-10-05 19:19:07 [DEBUG] (sshd): Worker thread exited unexpectedly.
+2025-10-05 19:17:47 [ERROR] (docker): Inference completed in 143.30 ms.
+2025-10-05 19:17:57 [DEBUG] (openvino): Restarting container due to memory limit.
+2025-10-05 19:13:28 [INFO] (openvino): Restarting container due to memory limit.
+2025-10-05 19:22:59 [WARN] (sshd): Cache miss for key: session_id.
+2025-10-05 19:13:42 [DEBUG] (openvino): Worker thread exited unexpectedly.
+2025-10-05 19:05:49 [INFO] (sshd): Connection timeout. Retrying...
+2025-10-05 19:17:10 [CRITICAL] (systemd): Unexpected token in input stream.
+2025-10-05 19:20:35 [ERROR] (openvino): New client connected from 192.168.0.107
+2025-10-05 19:17:28 [ERROR] (redis): Unexpected token in input stream.
+2025-10-05 19:27:37 [ERROR] (sshd): Restarting container due to memory limit.
+2025-10-05 19:09:21 [DEBUG] (nginx): Started service successfully.
+2025-10-05 19:16:13 [WARN] (scheduler): New client connected from 192.168.0.107
+2025-10-05 19:14:38 [WARN] (redis): Worker thread exited unexpectedly.
+2025-10-05 19:16:29 [DEBUG] (postgres): Unexpected token in input stream.
+2025-10-05 19:06:07 [DEBUG] (systemd): New client connected from 192.168.0.107
+2025-10-05 19:14:59 [INFO] (postgres): Connection established.
+2025-10-05 19:16:53 [WARN] (kernel): Connection established.
+2025-10-05 19:26:01 [DEBUG] (docker): Started service successfully.
+2025-10-05 19:11:42 [ERROR] (openvino): Connection established.
+2025-10-05 19:24:37 [INFO] (sshd): Worker thread exited unexpectedly.
+2025-10-05 19:22:58 [INFO] (nginx): Restarting container due to memory limit.
+2025-10-05 19:19:25 [ERROR] (openvino): Unexpected token in input stream.
+2025-10-05 19:06:23 [WARN] (systemd): Restarting container due to memory limit.
+2025-10-05 19:23:31 [WARN] (kernel): Inference completed in 143.30 ms.
+2025-10-05 19:31:22 [ERROR] (redis): Connection established.
+2025-10-05 19:06:29 [DEBUG] (scheduler): Connection timeout. Retrying...
+2025-10-05 19:31:52 [ERROR] (nginx): Connection established.
+2025-10-05 19:24:15 [ERROR] (openvino): Started service successfully.
+2025-10-05 19:32:22 [ERROR] (docker): Inference completed in 143.30 ms.
+2025-10-05 19:18:37 [DEBUG] (sshd): Connection timeout. Retrying...
+2025-10-05 19:08:40 [DEBUG] (scheduler): Cache miss for key: session_id.
+2025-10-05 19:16:51 [WARN] (openvino): Connection established.
+2025-10-05 19:10:49 [ERROR] (sshd): GPU temperature at 79.8°C
+2025-10-05 19:31:33 [ERROR] (docker): Connection timeout. Retrying...
+2025-10-05 19:29:42 [INFO] (sshd): Cache miss for key: session_id.
+2025-10-05 19:25:43 [WARN] (scheduler): Cache miss for key: session_id.
+2025-10-05 19:08:58 [DEBUG] (redis): Cache miss for key: session_id.
+2025-10-05 19:28:13 [ERROR] (rag_agent): New client connected from 192.168.0.107
+2025-10-05 19:17:40 [INFO] (systemd): Unexpected token in input stream.
+2025-10-05 19:24:17 [ERROR] (sshd): Started service successfully.
+2025-10-05 19:28:49 [ERROR] (redis): Connection established.
+2025-10-05 19:22:25 [WARN] (docker): Worker thread exited unexpectedly.
+2025-10-05 19:22:34 [DEBUG] (docker): Cache miss for key: session_id.
+2025-10-05 19:22:43 [WARN] (systemd): Restarting container due to memory limit.
+2025-10-05 19:09:22 [INFO] (sshd): GPU temperature at 79.8°C
+2025-10-05 19:11:41 [WARN] (postgres): Restarting container due to memory limit.
+2025-10-05 19:36:52 [DEBUG] (systemd): Connection timeout. Retrying...
+2025-10-05 19:25:37 [ERROR] (rag_agent): New client connected from 192.168.0.107
+2025-10-05 19:21:09 [DEBUG] (postgres): Worker thread exited unexpectedly.
+2025-10-05 19:14:17 [WARN] (postgres): Connection timeout. Retrying...
+2025-10-05 19:09:40 [DEBUG] (docker): Unexpected token in input stream.
+2025-10-05 19:07:21 [ERROR] (redis): Inference completed in 143.30 ms.
+2025-10-05 19:35:59 [ERROR] (redis): New client connected from 192.168.0.107
+2025-10-05 19:05:01 [ERROR] (kernel): Connection timeout. Retrying...
+2025-10-05 19:38:52 [CRITICAL] (sshd): Worker thread exited unexpectedly.
+2025-10-05 19:24:31 [ERROR] (rag_agent): Worker thread exited unexpectedly.
+2025-10-05 19:32:01 [CRITICAL] (redis): GPU temperature at 79.8°C
+2025-10-05 19:10:01 [CRITICAL] (kernel): Worker thread exited unexpectedly.
+2025-10-05 19:29:56 [DEBUG] (sshd): Started service successfully.
+2025-10-05 19:37:37 [INFO] (nginx): GPU temperature at 79.8°C
+2025-10-05 19:17:43 [WARN] (systemd): Inference completed in 143.30 ms.
+2025-10-05 19:10:13 [CRITICAL] (scheduler): New client connected from 192.168.0.107
+2025-10-05 19:05:10 [WARN] (openvino): Cache miss for key: session_id.
+2025-10-05 19:25:43 [ERROR] (systemd): New client connected from 192.168.0.107
+2025-10-05 19:05:12 [WARN] (systemd): New client connected from 192.168.0.107
+2025-10-05 19:23:25 [INFO] (systemd): Connection timeout. Retrying...
+2025-10-05 19:23:33 [INFO] (scheduler): Cache miss for key: session_id.
+2025-10-05 19:23:41 [WARN] (nginx): GPU temperature at 79.8°C
+2025-10-05 19:10:34 [WARN] (redis): Unexpected token in input stream.
+2025-10-05 19:34:37 [DEBUG] (scheduler): Worker thread exited unexpectedly.
+2025-10-05 19:34:49 [DEBUG] (scheduler): Started service successfully.
+2025-10-05 19:24:13 [CRITICAL] (scheduler): Connection timeout. Retrying...
+2025-10-05 19:40:39 [INFO] (scheduler): Worker thread exited unexpectedly.
+2025-10-05 19:32:41 [DEBUG] (nginx): Worker thread exited unexpectedly.
+2025-10-05 19:24:37 [DEBUG] (kernel): Inference completed in 143.30 ms.
+2025-10-05 19:16:27 [ERROR] (systemd): Connection established.
+2025-10-05 19:24:53 [WARN] (nginx): New client connected from 192.168.0.107
+2025-10-05 19:19:25 [WARN] (systemd): Restarting container due to memory limit.
+2025-10-05 19:33:36 [WARN] (kernel): Connection timeout. Retrying...
+2025-10-05 19:42:17 [WARN] (postgres): Connection established.
+2025-10-05 19:11:10 [DEBUG] (postgres): Unexpected token in input stream.
+2025-10-05 19:08:21 [DEBUG] (postgres): Restarting container due to memory limit.
+2025-10-05 19:19:55 [INFO] (redis): GPU temperature at 79.8°C
+2025-10-05 19:14:13 [DEBUG] (rag_agent): Inference completed in 143.30 ms.
+2025-10-05 19:17:12 [ERROR] (sshd): Cache miss for key: session_id.
+2025-10-05 19:11:25 [INFO] (redis): GPU temperature at 79.8°C
+2025-10-05 19:23:16 [DEBUG] (docker): Worker thread exited unexpectedly.
+2025-10-05 19:11:31 [INFO] (nginx): GPU temperature at 79.8°C
+2025-10-05 19:05:36 [INFO] (docker): Started service successfully.
+2025-10-05 19:35:37 [WARN] (systemd): Connection timeout. Retrying...
+2025-10-05 19:08:39 [DEBUG] (redis): Started service successfully.
+2025-10-05 19:26:53 [CRITICAL] (kernel): Cache miss for key: session_id.
+2025-10-05 19:30:04 [ERROR] (systemd): Connection established.
+2025-10-05 19:14:53 [WARN] (redis): Cache miss for key: session_id.
+2025-10-05 19:36:32 [INFO] (scheduler): Restarting container due to memory limit.
+2025-10-05 19:24:19 [INFO] (postgres): Cache miss for key: session_id.
+2025-10-05 19:21:19 [WARN] (sshd): New client connected from 192.168.0.107
+2025-10-05 19:12:01 [WARN] (kernel): GPU temperature at 79.8°C
+2025-10-05 19:37:16 [ERROR] (scheduler): GPU temperature at 79.8°C
+2025-10-05 19:18:27 [ERROR] (openvino): New client connected from 192.168.0.107
+2025-10-05 19:18:32 [INFO] (scheduler): Worker thread exited unexpectedly.
+2025-10-05 19:12:13 [WARN] (rag_agent): GPU temperature at 79.8°C
+2025-10-05 19:34:47 [DEBUG] (kernel): Cache miss for key: session_id.
+2025-10-05 19:12:19 [DEBUG] (nginx): Started service successfully.
+2025-10-05 19:44:52 [CRITICAL] (scheduler): New client connected from 192.168.0.107
+2025-10-05 19:18:57 [ERROR] (nginx): Connection established.
+2025-10-05 19:38:44 [WARN] (docker): Connection timeout. Retrying...
+2025-10-05 19:05:55 [WARN] (openvino): Connection established.
+2025-10-05 19:09:15 [WARN] (redis): Started service successfully.
+2025-10-05 19:35:57 [WARN] (openvino): Restarting container due to memory limit.
+2025-10-05 19:52:52 [WARN] (rag_agent): GPU temperature at 79.8°C
+2025-10-05 19:39:39 [WARN] (rag_agent): Connection timeout. Retrying...
+2025-10-05 19:49:59 [CRITICAL] (rag_agent): Cache miss for key: session_id.
+2025-10-05 19:46:49 [WARN] (postgres): Worker thread exited unexpectedly.
+2025-10-05 19:06:02 [WARN] (sshd): Unexpected token in input stream.
+2025-10-05 19:36:57 [CRITICAL] (rag_agent): Started service successfully.
+2025-10-05 19:54:22 [CRITICAL] (systemd): Cache miss for key: session_id.
+2025-10-05 19:13:01 [ERROR] (redis): Connection timeout. Retrying...
+2025-10-05 19:23:31 [CRITICAL] (nginx): GPU temperature at 79.8°C
+2025-10-05 19:16:37 [ERROR] (scheduler): Unexpected token in input stream.
+2025-10-05 19:44:49 [CRITICAL] (rag_agent): Unexpected token in input stream.
+2025-10-05 19:37:57 [ERROR] (redis): New client connected from 192.168.0.107
+2025-10-05 19:20:22 [INFO] (sshd): Started service successfully.
+2025-10-05 19:45:25 [INFO] (rag_agent): Restarting container due to memory limit.
+2025-10-05 19:34:52 [WARN] (kernel): Worker thread exited unexpectedly.
+2025-10-05 19:31:25 [CRITICAL] (postgres): Unexpected token in input stream.
+2025-10-05 19:31:33 [INFO] (openvino): GPU temperature at 79.8°C
+2025-10-05 19:57:07 [ERROR] (docker): New client connected from 192.168.0.107
+2025-10-05 19:53:43 [INFO] (nginx): Unexpected token in input stream.
+2025-10-05 19:31:57 [DEBUG] (openvino): Restarting container due to memory limit.
+2025-10-05 19:28:24 [DEBUG] (docker): Restarting container due to memory limit.
+2025-10-05 19:39:37 [WARN] (rag_agent): Worker thread exited unexpectedly.
+2025-10-05 19:36:04 [WARN] (kernel): Inference completed in 143.30 ms.
+2025-10-05 19:32:29 [CRITICAL] (redis): Unexpected token in input stream.
+2025-10-05 19:13:52 [DEBUG] (docker): Connection established.
+2025-10-05 19:25:13 [WARN] (docker): GPU temperature at 79.8°C
+2025-10-05 19:40:27 [DEBUG] (postgres): Connection timeout. Retrying...
+2025-10-05 19:59:37 [CRITICAL] (redis): Unexpected token in input stream.
+2025-10-05 19:06:26 [CRITICAL] (postgres): Cache miss for key: session_id.
+2025-10-05 19:33:17 [ERROR] (sshd): GPU temperature at 79.8°C
+2025-10-05 19:48:49 [DEBUG] (kernel): GPU temperature at 79.8°C
+2025-10-05 19:18:05 [CRITICAL] (systemd): Connection timeout. Retrying...
+2025-10-05 19:45:20 [CRITICAL] (docker): Started service successfully.
+2025-10-05 19:22:07 [WARN] (kernel): New client connected from 192.168.0.107
+2025-10-05 19:57:27 [WARN] (sshd): Unexpected token in input stream.
+2025-10-05 19:30:09 [ERROR] (openvino): Restarting container due to memory limit.
+2025-10-05 19:38:10 [CRITICAL] (scheduler): Worker thread exited unexpectedly.
+2025-10-05 19:46:15 [ERROR] (redis): GPU temperature at 79.8°C
+2025-10-05 19:22:32 [WARN] (kernel): Cache miss for key: session_id.
+2025-10-05 19:10:37 [CRITICAL] (postgres): Inference completed in 143.30 ms.
+2025-10-05 19:38:46 [ERROR] (redis): Started service successfully.
+2025-10-05 19:38:55 [WARN] (sshd): New client connected from 192.168.0.107
+2025-10-05 19:51:13 [WARN] (docker): Unexpected token in input stream.
+2025-10-05 19:39:13 [WARN] (openvino): Cache miss for key: session_id.
+2025-10-05 19:14:52 [CRITICAL] (openvino): Connection timeout. Retrying...
+2025-10-05 20:04:07 [WARN] (rag_agent): GPU temperature at 79.8°C
+2025-10-05 19:56:08 [DEBUG] (sshd): Cache miss for key: session_id.
+2025-10-05 20:00:29 [INFO] (scheduler): GPU temperature at 79.8°C
+2025-10-05 19:44:07 [INFO] (rag_agent): Inference completed in 143.30 ms.
+2025-10-05 19:48:27 [INFO] (systemd): Unexpected token in input stream.
+2025-10-05 19:44:27 [INFO] (openvino): Restarting container due to memory limit.
+2025-10-05 19:40:25 [ERROR] (docker): Worker thread exited unexpectedly.
+2025-10-05 19:53:13 [CRITICAL] (systemd): Inference completed in 143.30 ms.
+2025-10-05 19:11:05 [WARN] (systemd): New client connected from 192.168.0.107
+2025-10-05 19:23:52 [ERROR] (openvino): GPU temperature at 79.8°C
+2025-10-05 19:36:45 [CRITICAL] (kernel): Cache miss for key: session_id.
+2025-10-05 19:54:01 [CRITICAL] (openvino): Connection timeout. Retrying...
+2025-10-05 19:06:55 [INFO] (kernel): Unexpected token in input stream.
+2025-10-05 19:24:12 [WARN] (kernel): Started service successfully.
+2025-10-05 20:07:37 [ERROR] (sshd): Connection established.
+2025-10-05 19:11:19 [ERROR] (kernel): Inference completed in 143.30 ms.
+2025-10-05 19:28:49 [DEBUG] (rag_agent): Inference completed in 143.30 ms.
+2025-10-05 19:24:32 [ERROR] (docker): Worker thread exited unexpectedly.
+2025-10-05 19:51:01 [INFO] (postgres): Unexpected token in input stream.
+2025-10-05 20:08:52 [CRITICAL] (postgres): Connection established.
+2025-10-05 19:38:05 [INFO] (postgres): Connection established.
+2025-10-05 19:07:04 [DEBUG] (docker): Cache miss for key: session_id.
+2025-10-05 19:47:17 [DEBUG] (postgres): Worker thread exited unexpectedly.
+2025-10-05 19:56:25 [WARN] (redis): Inference completed in 143.30 ms.
+2025-10-05 19:56:37 [WARN] (sshd): Inference completed in 143.30 ms.
+2025-10-05 19:34:14 [WARN] (postgres): Restarting container due to memory limit.
+2025-10-05 20:01:33 [WARN] (kernel): Restarting container due to memory limit.
+2025-10-05 20:06:19 [INFO] (openvino): New client connected from 192.168.0.107
+2025-10-05 19:20:53 [WARN] (kernel): Connection established.
+2025-10-05 19:25:32 [WARN] (sshd): New client connected from 192.168.0.107
+2025-10-05 19:07:13 [CRITICAL] (openvino): Inference completed in 143.30 ms.
+2025-10-05 19:21:05 [CRITICAL] (kernel): Connection timeout. Retrying...
+2025-10-05 19:30:25 [CRITICAL] (systemd): Connection established.
+2025-10-05 19:58:25 [INFO] (scheduler): GPU temperature at 79.8°C
+2025-10-05 19:44:37 [DEBUG] (docker): Inference completed in 143.30 ms.
+2025-10-05 19:11:59 [ERROR] (postgres): Cache miss for key: session_id.
+2025-10-05 19:54:19 [WARN] (openvino): GPU temperature at 79.8°C
+2025-10-05 19:49:47 [INFO] (kernel): Connection established.
+2025-10-05 20:04:09 [ERROR] (openvino): Worker thread exited unexpectedly.
+2025-10-05 19:54:52 [ERROR] (scheduler): Restarting container due to memory limit.
+2025-10-05 20:09:21 [WARN] (sshd): Connection established.
+2025-10-05 19:45:40 [ERROR] (scheduler): New client connected from 192.168.0.107
+2025-10-05 19:21:49 [WARN] (postgres): New client connected from 192.168.0.107
+2025-10-05 19:21:53 [CRITICAL] (openvino): Inference completed in 143.30 ms.
+2025-10-05 19:55:47 [WARN] (rag_agent): GPU temperature at 79.8°C
+2025-10-05 19:22:01 [ERROR] (kernel): Unexpected token in input stream.
+2025-10-05 20:05:53 [WARN] (rag_agent): Unexpected token in input stream.
+2025-10-05 20:01:13 [CRITICAL] (nginx): Worker thread exited unexpectedly.
+2025-10-05 19:27:07 [ERROR] (nginx): Restarting container due to memory limit.
+2025-10-05 19:37:02 [INFO] (scheduler): New client connected from 192.168.0.107
+2025-10-05 19:51:57 [DEBUG] (rag_agent): Connection established.
+2025-10-05 20:06:58 [CRITICAL] (docker): GPU temperature at 79.8°C
+2025-10-05 19:22:29 [WARN] (sshd): Unexpected token in input stream.
+2025-10-05 19:12:35 [INFO] (rag_agent): New client connected from 192.168.0.107
+2025-10-05 20:02:37 [WARN] (docker): Worker thread exited unexpectedly.
+2025-10-05 19:27:42 [INFO] (redis): Cache miss for key: session_id.
+2025-10-05 19:07:39 [CRITICAL] (systemd): Cache miss for key: session_id.
+2025-10-05 19:48:04 [WARN] (docker): Restarting container due to memory limit.
+2025-10-05 19:58:21 [ERROR] (docker): Connection timeout. Retrying...
+2025-10-05 19:22:57 [CRITICAL] (redis): Worker thread exited unexpectedly.
+2025-10-05 20:03:49 [CRITICAL] (postgres): Started service successfully.
+2025-10-05 20:14:15 [ERROR] (openvino): Started service successfully.
+2025-10-05 20:19:37 [DEBUG] (redis): Started service successfully.
+2025-10-05 19:48:58 [ERROR] (postgres): Started service successfully.
+2025-10-05 19:33:37 [DEBUG] (kernel): Unexpected token in input stream.
+2025-10-05 19:49:16 [INFO] (docker): Cache miss for key: session_id.
+2025-10-05 19:44:13 [WARN] (scheduler): Connection established.
+2025-10-05 20:15:39 [CRITICAL] (postgres): Cache miss for key: session_id.
+2025-10-05 20:21:07 [INFO] (postgres): Cache miss for key: session_id.
+2025-10-05 19:49:52 [WARN] (docker): Inference completed in 143.30 ms.
+2025-10-05 20:16:21 [ERROR] (openvino): Restarting container due to memory limit.
+2025-10-05 19:55:27 [DEBUG] (openvino): Worker thread exited unexpectedly.
+2025-10-05 19:39:43 [WARN] (rag_agent): Started service successfully.
+2025-10-05 19:23:53 [CRITICAL] (openvino): Started service successfully.
+2025-10-05 20:01:17 [DEBUG] (redis): Started service successfully.
+2025-10-05 19:24:01 [CRITICAL] (redis): Connection established.
+2025-10-05 20:12:23 [WARN] (systemd): Inference completed in 143.30 ms.
+2025-10-05 20:17:59 [DEBUG] (redis): New client connected from 192.168.0.107
+2025-10-05 19:35:01 [CRITICAL] (nginx): Restarting container due to memory limit.
+2025-10-05 19:13:27 [ERROR] (rag_agent): GPU temperature at 79.8°C
+2025-10-05 20:24:07 [CRITICAL] (redis): Started service successfully.
+2025-10-05 19:08:04 [DEBUG] (kernel): Unexpected token in input stream.
+2025-10-05 19:29:57 [DEBUG] (scheduler): Worker thread exited unexpectedly.
+2025-10-05 19:30:02 [DEBUG] (openvino): Connection timeout. Retrying...
+2025-10-05 20:03:07 [INFO] (nginx): GPU temperature at 79.8°C
+2025-10-05 20:25:22 [DEBUG] (redis): Cache miss for key: session_id.
+2025-10-05 19:41:21 [INFO] (scheduler): Worker thread exited unexpectedly.
+2025-10-05 19:47:01 [INFO] (scheduler): Connection established.
+2025-10-05 19:30:27 [CRITICAL] (systemd): Inference completed in 143.30 ms.
+2025-10-05 19:47:17 [DEBUG] (systemd): GPU temperature at 79.8°C
+2025-10-05 20:15:25 [ERROR] (rag_agent): Unexpected token in input stream.
+2025-10-05 20:21:15 [CRITICAL] (postgres): Connection established.
+2025-10-05 19:47:41 [ERROR] (postgres): Started service successfully.
+2025-10-05 19:59:07 [CRITICAL] (sshd): Worker thread exited unexpectedly.
+2025-10-05 20:04:57 [WARN] (postgres): Restarting container due to memory limit.
+2025-10-05 19:13:59 [ERROR] (rag_agent): Unexpected token in input stream.
+2025-10-05 19:31:07 [ERROR] (postgres): Connection timeout. Retrying...
+2025-10-05 19:48:21 [DEBUG] (rag_agent): New client connected from 192.168.0.107
+2025-10-05 19:25:33 [INFO] (postgres): Cache miss for key: session_id.
+2025-10-05 19:42:52 [INFO] (sshd): Worker thread exited unexpectedly.
+2025-10-05 20:06:03 [ERROR] (postgres): Started service successfully.
+2025-10-05 20:23:35 [DEBUG] (kernel): Unexpected token in input stream.
+2025-10-05 19:25:49 [ERROR] (nginx): Started service successfully.
+2025-10-05 20:12:25 [INFO] (docker): Started service successfully.
+2025-10-05 19:37:37 [CRITICAL] (openvino): Restarting container due to memory limit.
+2025-10-05 20:30:22 [CRITICAL] (systemd): Connection timeout. Retrying...
+2025-10-05 20:13:01 [ERROR] (nginx): Connection timeout. Retrying...
+2025-10-05 20:01:27 [DEBUG] (postgres): Connection timeout. Retrying...
+2025-10-05 20:25:13 [CRITICAL] (sshd): Cache miss for key: session_id.
+2025-10-05 19:49:57 [ERROR] (postgres): Restarting container due to memory limit.
+2025-10-05 20:25:41 [INFO] (postgres): GPU temperature at 79.8°C
+2025-10-05 20:02:07 [ERROR] (systemd): Started service successfully.
+2025-10-05 20:02:17 [ERROR] (postgres): Cache miss for key: session_id.
+2025-10-05 20:20:24 [INFO] (rag_agent): New client connected from 192.168.0.107
+2025-10-05 19:26:37 [DEBUG] (openvino): Started service successfully.
+2025-10-05 19:44:44 [ERROR] (kernel): Cache miss for key: session_id.
+2025-10-05 19:20:43 [CRITICAL] (docker): Cache miss for key: session_id.
+2025-10-05 19:26:49 [CRITICAL] (docker): Worker thread exited unexpectedly.
+2025-10-05 19:26:53 [WARN] (openvino): Cache miss for key: session_id.
+2025-10-05 19:51:17 [ERROR] (rag_agent): New client connected from 192.168.0.107
+2025-10-05 19:33:07 [WARN] (postgres): GPU temperature at 79.8°C
+2025-10-05 20:34:22 [CRITICAL] (scheduler): Unexpected token in input stream.
+2025-10-05 19:45:33 [CRITICAL] (docker): Restarting container due to memory limit.
+2025-10-05 19:57:58 [ERROR] (docker): Worker thread exited unexpectedly.
+2025-10-05 19:45:47 [WARN] (postgres): Worker thread exited unexpectedly.
+2025-10-05 19:27:21 [DEBUG] (scheduler): Inference completed in 143.30 ms.
+2025-10-05 20:35:37 [DEBUG] (nginx): Connection timeout. Retrying...
+2025-10-05 19:46:08 [ERROR] (rag_agent): Cache miss for key: session_id.
+2025-10-05 20:36:07 [DEBUG] (rag_agent): Unexpected token in input stream.
+2025-10-05 20:36:22 [DEBUG] (scheduler): Unexpected token in input stream.
+2025-10-05 20:24:05 [WARN] (rag_agent): Restarting container due to memory limit.
+2025-10-05 19:52:53 [CRITICAL] (sshd): Cache miss for key: session_id.
+2025-10-05 20:05:37 [WARN] (redis): New client connected from 192.168.0.107
+2025-10-05 19:53:09 [DEBUG] (openvino): Inference completed in 143.30 ms.
+2025-10-05 19:53:17 [CRITICAL] (openvino): Started service successfully.
+2025-10-05 20:18:49 [WARN] (postgres): Started service successfully.
+2025-10-05 20:12:39 [CRITICAL] (postgres): Unexpected token in input stream.
+2025-10-05 19:28:09 [CRITICAL] (systemd): Inference completed in 143.30 ms.
+2025-10-05 20:19:25 [INFO] (nginx): GPU temperature at 79.8°C
+2025-10-05 20:06:47 [INFO] (sshd): Restarting container due to memory limit.
+2025-10-05 20:39:07 [INFO] (systemd): Connection timeout. Retrying...
+2025-10-05 19:21:58 [WARN] (rag_agent): Restarting container due to memory limit.
+2025-10-05 19:28:29 [ERROR] (postgres): Connection timeout. Retrying...
+2025-10-05 20:00:58 [DEBUG] (scheduler): Restarting container due to memory limit.
+2025-10-05 20:01:07 [ERROR] (nginx): Restarting container due to memory limit.
+2025-10-05 19:28:41 [ERROR] (redis): Unexpected token in input stream.
+2025-10-05 20:21:01 [WARN] (sshd): Worker thread exited unexpectedly.
+2025-10-05 20:01:34 [CRITICAL] (redis): Restarting container due to memory limit.
+2025-10-05 20:08:17 [CRITICAL] (kernel): Inference completed in 143.30 ms.
+2025-10-05 19:22:22 [CRITICAL] (rag_agent): Worker thread exited unexpectedly.
+2025-10-05 19:09:13 [DEBUG] (postgres): GPU temperature at 79.8°C
+2025-10-05 20:28:38 [WARN] (nginx): Connection established.
+2025-10-05 19:29:09 [INFO] (sshd): Connection timeout. Retrying...
+2025-10-05 20:22:25 [CRITICAL] (scheduler): Unexpected token in input stream.
+2025-10-05 19:09:17 [DEBUG] (systemd): Connection timeout. Retrying...
+2025-10-05 19:22:40 [INFO] (rag_agent): Started service successfully.
+2025-10-05 19:49:31 [INFO] (kernel): Connection established.
+2025-10-05 20:16:30 [ERROR] (rag_agent): New client connected from 192.168.0.107
+2025-10-05 19:49:45 [CRITICAL] (nginx): Restarting container due to memory limit.
+2025-10-05 20:10:07 [INFO] (postgres): Inference completed in 143.30 ms.
+2025-10-05 20:17:03 [ERROR] (kernel): Cache miss for key: session_id.
+2025-10-05 19:16:11 [DEBUG] (openvino): Cache miss for key: session_id.
+2025-10-05 19:43:25 [INFO] (openvino): Unexpected token in input stream.
+2025-10-05 19:43:31 [CRITICAL] (openvino): Connection established.
+2025-10-05 19:50:27 [DEBUG] (docker): New client connected from 192.168.0.107
+2025-10-05 19:36:52 [DEBUG] (docker): Cache miss for key: session_id.
+2025-10-05 19:57:33 [CRITICAL] (nginx): Connection timeout. Retrying...
+2025-10-05 20:18:20 [WARN] (sshd): GPU temperature at 79.8°C
+2025-10-05 19:16:25 [ERROR] (kernel): Restarting container due to memory limit.
+2025-10-05 19:57:57 [CRITICAL] (openvino): Started service successfully.
+2025-10-05 19:16:29 [CRITICAL] (scheduler): New client connected from 192.168.0.107
+2025-10-05 19:30:25 [INFO] (openvino): Connection established.
+2025-10-05 20:12:17 [ERROR] (redis): Worker thread exited unexpectedly.
+2025-10-05 19:16:35 [INFO] (rag_agent): Started service successfully.
+2025-10-05 19:44:37 [ERROR] (postgres): Inference completed in 143.30 ms.
+2025-10-05 20:33:50 [CRITICAL] (docker): Inference completed in 143.30 ms.
+2025-10-05 20:19:59 [ERROR] (redis): Restarting container due to memory limit.
+2025-10-05 20:41:19 [INFO] (scheduler): Unexpected token in input stream.
+2025-10-05 19:45:01 [WARN] (rag_agent): Connection timeout. Retrying...
+2025-10-05 19:59:17 [DEBUG] (nginx): Cache miss for key: session_id.
+2025-10-05 20:20:43 [WARN] (kernel): Started service successfully.
+2025-10-05 20:13:47 [CRITICAL] (sshd): Restarting container due to memory limit.
+2025-10-05 19:45:25 [DEBUG] (sshd): New client connected from 192.168.0.107
+2025-10-05 19:16:55 [ERROR] (docker): New client connected from 192.168.0.107
+2025-10-05 19:24:07 [INFO] (rag_agent): Connection timeout. Retrying...
+2025-10-05 20:50:22 [DEBUG] (postgres): Restarting container due to memory limit.
+2025-10-05 20:29:01 [INFO] (kernel): Started service successfully.
+2025-10-05 20:36:26 [CRITICAL] (kernel): Inference completed in 143.30 ms.
+2025-10-05 19:17:05 [WARN] (scheduler): Restarting container due to memory limit.
+2025-10-05 19:38:52 [ERROR] (redis): Connection established.
+2025-10-05 19:38:57 [INFO] (nginx): New client connected from 192.168.0.107
+2025-10-05 20:51:52 [CRITICAL] (kernel): Restarting container due to memory limit.
+2025-10-05 20:37:31 [CRITICAL] (rag_agent): Inference completed in 143.30 ms.
+2025-10-05 19:46:31 [INFO] (redis): Connection timeout. Retrying...
+2025-10-05 19:24:37 [DEBUG] (sshd): Worker thread exited unexpectedly.
+2025-10-05 19:39:22 [INFO] (nginx): Inference completed in 143.30 ms.
+2025-10-05 19:46:49 [WARN] (kernel): Started service successfully.
+2025-10-05 20:23:50 [DEBUG] (systemd): Inference completed in 143.30 ms.
+2025-10-05 19:32:13 [DEBUG] (kernel): New client connected from 192.168.0.107
+2025-10-05 19:24:52 [CRITICAL] (rag_agent): Unexpected token in input stream.
+2025-10-05 19:39:47 [DEBUG] (openvino): New client connected from 192.168.0.107
+2025-10-05 20:54:22 [WARN] (postgres): Restarting container due to memory limit.
+2025-10-05 19:10:05 [DEBUG] (sshd): Unexpected token in input stream.
+2025-10-05 20:54:52 [CRITICAL] (rag_agent): Connection timeout. Retrying...
+2025-10-05 19:25:07 [DEBUG] (nginx): Unexpected token in input stream.
+2025-10-05 20:55:22 [ERROR] (redis): Worker thread exited unexpectedly.
+2025-10-05 19:47:49 [CRITICAL] (rag_agent): Restarting container due to memory limit.
+2025-10-05 19:10:10 [CRITICAL] (systemd): Inference completed in 143.30 ms.
+2025-10-05 20:40:59 [INFO] (docker): Unexpected token in input stream.
+2025-10-05 20:48:47 [CRITICAL] (docker): Connection established.
+2025-10-05 19:55:49 [WARN] (rag_agent): Restarting container due to memory limit.
+2025-10-05 20:56:52 [WARN] (systemd): Started service successfully.
+2025-10-05 19:56:03 [INFO] (redis): New client connected from 192.168.0.107
+2025-10-05 20:49:43 [INFO] (rag_agent): Inference completed in 143.30 ms.
+2025-10-05 20:57:37 [INFO] (docker): Started service successfully.
+2025-10-05 19:17:59 [ERROR] (postgres): GPU temperature at 79.8°C
+2025-10-05 19:25:43 [INFO] (systemd): Cache miss for key: session_id.
+2025-10-05 19:33:29 [CRITICAL] (systemd): Unexpected token in input stream.
+2025-10-05 20:12:13 [DEBUG] (docker): GPU temperature at 79.8°C
+2025-10-05 19:56:52 [CRITICAL] (scheduler): Connection timeout. Retrying...
+2025-10-05 20:59:07 [DEBUG] (nginx): Started service successfully.
+2025-10-05 20:20:27 [INFO] (rag_agent): New client connected from 192.168.0.107
+2025-10-05 19:26:01 [ERROR] (sshd): Restarting container due to memory limit.
+2025-10-05 19:41:42 [DEBUG] (sshd): Connection timeout. Retrying...
+2025-10-05 19:26:07 [ERROR] (sshd): Inference completed in 143.30 ms.
+2025-10-05 20:44:40 [CRITICAL] (kernel): Inference completed in 143.30 ms.
+2025-10-05 20:29:09 [WARN] (systemd): GPU temperature at 79.8°C
+2025-10-05 20:13:34 [WARN] (redis): Worker thread exited unexpectedly.
+2025-10-05 20:53:13 [CRITICAL] (kernel): Cache miss for key: session_id.
+2025-10-05 20:05:57 [ERROR] (systemd): Inference completed in 143.30 ms.
+2025-10-05 19:34:21 [INFO] (scheduler): New client connected from 192.168.0.107
+2025-10-05 20:14:10 [INFO] (nginx): New client connected from 192.168.0.107
+2025-10-05 19:50:25 [WARN] (redis): GPU temperature at 79.8°C
+2025-10-05 19:18:35 [WARN] (docker): Started service successfully.
+2025-10-05 20:30:37 [DEBUG] (sshd): New client connected from 192.168.0.107
+2025-10-05 20:46:50 [DEBUG] (sshd): Cache miss for key: session_id.
+2025-10-05 19:10:39 [WARN] (postgres): Unexpected token in input stream.
+2025-10-05 20:31:10 [DEBUG] (sshd): Restarting container due to memory limit.
+2025-10-05 21:03:37 [ERROR] (rag_agent): Connection established.
+2025-10-05 20:39:37 [CRITICAL] (redis): New client connected from 192.168.0.107
+2025-10-05 20:47:55 [DEBUG] (openvino): Connection timeout. Retrying...
+2025-10-05 19:35:05 [DEBUG] (scheduler): GPU temperature at 79.8°C
+2025-10-05 20:07:41 [DEBUG] (redis): Connection timeout. Retrying...
+2025-10-05 19:18:55 [ERROR] (kernel): Restarting container due to memory limit.
+2025-10-05 20:16:07 [ERROR] (scheduler): Restarting container due to memory limit.
+2025-10-05 19:43:32 [DEBUG] (rag_agent): Started service successfully.
+2025-10-05 20:49:13 [ERROR] (docker): Inference completed in 143.30 ms.
+2025-10-05 19:43:42 [WARN] (scheduler): GPU temperature at 79.8°C
+2025-10-05 20:00:15 [DEBUG] (kernel): Cache miss for key: session_id.
+2025-10-05 20:58:07 [WARN] (openvino): Cache miss for key: session_id.
+2025-10-05 19:27:25 [WARN] (docker): Worker thread exited unexpectedly.
+2025-10-05 19:10:54 [INFO] (redis): New client connected from 192.168.0.107
+2025-10-05 19:19:13 [CRITICAL] (systemd): Cache miss for key: session_id.
+2025-10-05 20:00:50 [DEBUG] (nginx): Restarting container due to memory limit.
